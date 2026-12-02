@@ -1,0 +1,10 @@
+{
+  "name": "demo_pack",
+  "title": "Demo notes (authored for testing, NOT from any book)",
+  "language": "en",
+  "source_files": ["demo_visualization_notes.md"],
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "chunk_target_words": 140,
+  "chunk_overlap_sentences": 1,
+  "is_demo": true
+}

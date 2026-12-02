@@ -1,0 +1,27 @@
+# lingkungan Python
+.venv/
+.venv_test/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# buku berhak cipta (JANGAN diunggah)
+*.pdf
+
+# data olahan, dibangun ulang oleh pengguna
+data/indexes/
+data/emb_cache/
+data/BACKUP/
+data/graph/graph.json
+*.npy
+*.faiss
+
+# berkas yang mungkin memuat teks buku (putuskan setelah dicek)
+data/pools/
+data/rating/
+data/results/
+
+# log, token
+*.log
+.env
+*.env

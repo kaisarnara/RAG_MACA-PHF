@@ -1,0 +1,21 @@
+query_id,query,lang,concepts,expected_action,split
+Q001,Why does my chart look too busy and cluttered?,en,CLUTTER,,dev
+Q002,Grafik saya terlalu ramai; elemen apa yang sebaiknya dihapus?,id,CLUTTER,,dev
+Q003,Which parts of a chart can I remove without losing information?,en,CLUTTER,,dev
+Q004,How should I use color to highlight one category?,en,COLOR,,dev
+Q005,Kenapa terlalu banyak warna membuat grafik sulit dipahami?,id,COLOR,,dev
+Q006,When should I choose a bar chart instead of a pie chart?,en,CHART_SELECTION,,dev
+Q007,Kapan sebaiknya saya memakai diagram batang dan bukan diagram lingkaran?,id,CHART_SELECTION,,dev
+Q008,Why is a 3D chart a bad idea?,en,CHART_SELECTION,,dev
+Q009,Why must a bar chart start at zero?,en,BAR_BASELINE,,dev
+Q010,Mengapa sumbu diagram batang harus dimulai dari nol?,id,BAR_BASELINE,,dev
+Q011,How should I write a good title and label directly on the chart?,en,ANNOTATION_LABELS,,dev
+Q012,Bagaimana cara menulis judul dan label yang menjelaskan grafik?,id,ANNOTATION_LABELS,,dev
+Q013,How do I decide what my audience needs to know?,en,AUDIENCE_CONTEXT,,test
+Q014,Bagaimana cara mengetahui siapa audiens dan apa yang saya ingin mereka lakukan?,id,AUDIENCE_CONTEXT,,test
+Q015,How can I direct the viewer's attention to the key point?,en,FOCUS_ATTENTION,,test
+Q016,Bagaimana cara mengarahkan perhatian pembaca ke pesan utama grafik?,id,FOCUS_ATTENTION,,test
+Q017,How do I structure a data presentation like a story?,en,STORY,,test
+Q018,Bagaimana menyusun presentasi data agar punya alur cerita?,id,STORY,,test
+Q019,Why do alignment and white space matter in a chart?,en,DESIGN_ALIGNMENT,,test
+Q020,Mengapa perataan dan ruang kosong penting dalam sebuah grafik?,id,DESIGN_ALIGNMENT,,test

@@ -1,0 +1,31 @@
+﻿query_id,query,lang,concepts,expected_action;
+N01,What is the difference between exploring data and explaining it to an audience?,en,EXPLORATORY_EXPLANATORY,;
+N02,Bagaimana saya menentukan siapa audiens grafik saya dan apa yang mereka butuhkan?,id,AUDIENCE_CONTEXT,;
+N03,How do I state the single most important message of my presentation in one sentence?,en,BIG_IDEA_STORYBOARD,;
+N04,Apa yang harus saya minta dilakukan audiens setelah melihat presentasi data saya?,id,CALL_TO_ACTION,;
+N05,Should I present my analysis live or send it as a document and how does that change the design?,en,COMMUNICATION_MECHANISM,;
+N06,When is a table a better choice than a chart?,en,TEXT_AND_TABLES,;
+N07,Mengapa diagram lingkaran dan donat sering dianggap sulit dibaca?,id,AVOID_CHARTS,;
+N08,What kind of chart should I use to show how a value changes over many months?,en,POINTS_LINES,;BAR_CHARTS,
+N09,Apakah boleh memotong sumbu vertikal diagram batang supaya perbedaan terlihat jelas?,id,BAR_BASELINE;BAR_CHARTS,
+N10,How should I order the categories in a bar chart?,en,ORDERING_CATEGORIES;BAR_CHARTS,
+N11,What can I use instead of a pie chart or a 3D chart to show proportions?,en,AVOID_CHARTS;AREA_AND_OTHER,
+N12,Bagaimana cara menghapus elemen yang tidak perlu dari grafik tanpa kehilangan informasi?,id,CLUTTER;DATA_INK,
+N13,Why does a cluttered slide make it harder for people to understand it?,en,CLUTTER;COGNITIVE_LOAD,
+N14,What is the data-ink ratio and how does it guide what I keep or remove?,en,DATA_INK,;
+N15,Bagaimana prinsip kedekatan dan kesamaan membantu membuat grafik lebih tertata?,id,GESTALT,;
+N16,My slide feels randomly scattered. How do I arrange things so it looks tidy?,en,ALIGNMENT_WHITESPACE,;
+N17,Bagaimana memastikan warna grafik tetap terbaca oleh orang yang buta warna?,id,COLOR;ACCESSIBILITY,
+N18,What are preattentive attributes and how can I use them to guide the viewer's eye?,en,PREATTENTIVE_ATTRIBUTES,;
+N19,Bagaimana otak memproses informasi visual dan mengapa memori jangka pendek terbatas?,id,ATTENTION_MEMORY,;
+N20,How do I create a visual hierarchy so readers know what to look at first?,en,VISUAL_HIERARCHY;POSITION_ON_PAGE,
+N21,Di bagian halaman mana pembaca biasanya melihat lebih dulu dan bagaimana memanfaatkannya?,id,POSITION_ON_PAGE,;
+N22,What does it mean for a visual to have affordances and how do I design them into a slide?,en,AFFORDANCES,;
+N23,Bagaimana membuat grafik mudah dipahami oleh pembaca dengan tingkat kemampuan yang berbeda?,id,ACCESSIBILITY,;
+N24,Does making my chart look polished actually change how much people trust it?,en,AESTHETICS_ACCEPTANCE,;
+N25,Bagaimana cara menulis judul grafik yang menyampaikan kesimpulan dan bukan sekadar deskripsi?,id,ACTION_TITLES;NARRATIVE_HEADLINES,
+N26,How do I add text and callouts directly onto a chart instead of relying on a legend?,en,ANNOTATION_LABELS,;
+N27,How do I use contrast so that only the key point stands out?,en,CONTRAST_STRATEGIC;COLOR,
+N28,Bagaimana menyusun cerita data dengan awal tengah dan akhir?,id,STORY_STRUCTURE,;
+N29,How do I plan my presentation on paper with a storyboard before opening any software?,en,BIG_IDEA_STORYBOARD,;
+N30,Bagaimana saya bisa belajar dari contoh grafik yang bagus dengan membedah apa yang membuatnya berhasil?,id,MODEL_VISUALS,;

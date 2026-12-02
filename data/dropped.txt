@@ -1,0 +1,83 @@
+00000 hal 6 151 'cole nussbaumer knaflic' | Cover image: Cole Nussbaumer Knaflic Cover design: Wiley Cop
+00003 hal 6 34 'cole nussbaumer knaflic' | Library of Congress Cataloging-in-Publication Data: ISBN 978
+00004 hal 9 79 'contents' | foreword ix acknowledgments xi about the author xiii introdu
+00009 hal 13 166 'acknowledgments' | My timeline of thanks Thank you to… 2010−CURRENT My family, 
+00010 hal 13 154 'acknowledgments' | In addition to the people listed above, thanks to Bill Fallo
+00011 hal 13 74 'acknowledgments' | Mark Hillis and Alan Newstead, for recognizing and encouragi
+00012 hal 15 150 'about the author' | Cole Nussbaumer Knaflic tells stories with data. She special
+00013 hal 15 73 'about the author' | She has also acted as an adjunct faculty member at the Maryl
+00014 hal 17 148 'Bad graphs are everywhere' | I encounter a lot of less‐than‐stellar visuals in my work (a
+00015 hal 17 141 'Bad graphs are everywhere' | 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 2010 2011 2012 2
+00016 hal 17 34 'Bad graphs are everywhere' | Have not used Not satisfied at all Not very satisfied Somewh
+00021 hal 19 140 'Skilled in Microsoft Office? So is | eing adept with word processing applications, spreadsheets, 
+00023 hal 21 50 'Survey Results' | 11% 5% 40% 25% 19% PRE: How do you feel about doing science?
+00024 hal 21 144 'Pilot program was a success' | How do you feel about science? Based on survey of 100 studen
+00025 hal 22 16 'Pilot program was a success' | Product A Product B Product C Product D Product E Average Re
+00090 hal 48 18 'Storyboarding' | We’ll discuss additional considerations related to the narra
+00092 hal 51 141 'visual' | There are many different graphs and other types of visual di
+00093 hal 52 20 '91%' | Figure 2.1  The visuals I use most Vertical bar Horizontal b
+00096 hal 55 37 'Simple text' | In this case, a simple sentence would suffice: 20% of childr
+00104 hal 58 140 'Recommended reading F' | A B C A B C Category 1 15% 22% 42% Category 1 15% 22% 42% Ca
+00112 hal 62 59 'Lines' | Figure 2.8  Line graphs A 0 1 2 3 4 5 6 7 8 0 1 2 3 4 5 6 7 
+00116 hal 64 35 'Employee feedback over time' | Survey category | Percent favorable 80% 96% 85% 91% 76% 75% 
+00118 hal 65 110 'Employee feedback over time' | Survey category | Percent favorable 80% 96% 85% 91% 76% 75% 
+00135 hal 73 57 'Brute‐force waterfall charts I' | Category 2 Category 3 Category 4 Category 5 Single series A 
+00152 hal 82 140 'To be avoided' | Number of issues 0 0.5 1 1.5 2 2.5 3 3.5 4 Jan Feb Mar Apr M
+00154 hal 84 142 'To be avoided' | This is something to be aware of when determining whether th
+00155 hal 84 27 'To be avoided' | $0.0 $0.2 $0.4 $0.6 $0.8 $1.0 Q1 Q2 Q3 Q4 Q1 Q2 Q3 Q4 2013 2
+00198 hal 109 140 'Decluttering: step‐by‐step' | Do not let them compete visually with your data. When you ca
+00235 hal 130 141 'Highlighting one aspect can make o | The added marks of data points and numeric labels are one pr
+00246 hal 135 145 'Color' | BRA 1 3 4 5 6 Brazil 1 3 4 5 6 CAN 2 3 6 12 8 Canada 2 3 6 1
+00259 hal 140 26 'Cultural color connotations W' | Category 3 Category 4 Category 5 ClientLogo Figure 4.16  Col
+00272 hal 146 158 'New Marriage Rate by Education' | Number of newly married adults per 1,000 marriage eligible a
+00282 hal 151 133 'New marriage rate by education' | New marriage rate by education New Marriage Rate by Educatio
+00301 hal 160 142 'Action titles on slides T' | In Figure 5.10, we take it a step further by adding a call t
+00308 hal 163 140 'Aesthetics' | 10% 18% 10% 17% 32% 20% 15% 11% Our Customers US Population 
+00318 hal 168 141 'Annual giving campaign progress' | $51,400 $33,967 $0 $10,000 $20,000 $30,000 $40,000 $50,000 $
+00322 hal 170 7 'Model visual #2: annotated line gr | Figure 6.2  Annotated line graph with forecast
+00323 hal 170 141 'Sales over time' | Data source: Sales Dashboard; annual figures are as of 12/31
+00328 hal 172 147 'Model visual #3: 100% stacked bars | The stacked bar chart in Figure 6.3 is an example visual fro
+00390 hal 200 17 'Tactics to help ensure that your s | Leverage a friend or colleague for their fresh perspective. 
+00402 hal 207 152 'Lesson 2: choose an appropriate di | Product E Product D Product C Product B Product A Average Re
+00405 hal 210 108 'Lesson 3: eliminate clutter' | Modify the x‐axis tick marks so they align with the data poi
+00406 hal 211 142 'Lesson 4: draw attention where you | With the view shown in Figure 8.6, we can much more easily s
+00409 hal 212 156 'Changing components of a graph in  | We can use this same view and strategy to concentrate on ano
+00413 hal 214 32 'Lesson 5: think like a designer' | Figure 8.10  Add text and align elements $0 $100 $200 $300 $
+00415 hal 215 141 'OUR GOAL:' | Understand how prices have changed over time in the competit
+00416 hal 217 140 'OUR GOAL:' | Retail price over time A B C D E Figure 8.15 Products C, D, 
+00417 hal 218 166 'OUR GOAL:' | E Figure 8.18 As of 2014, retail prices have converged, with
+00421 hal 221 69 'In closing' | To be competitive, we recommend introducing our product belo
+00430 hal 227 164 'CASE STUDY 2: Leveraging animation | For purpose of analysis "active user" is defined as the numb
+00432 hal 228 153 'CASE STUDY 2: Leveraging animation | For purpose of analysis "active user" is defined as the numb
+00433 hal 229 145 'CASE STUDY 2: Leveraging animation | May Apr Mar Feb Jan Dec Nov Oct Sep Aug Jul Jun May Apr Mar 
+00434 hal 231 158 'CASE STUDY 2: Leveraging animation | In early 2014, the number of active users increased along a 
+00435 hal 232 153 'CASE STUDY 2: Leveraging animation | For purpose of analysis "active user" is defined as the numb
+00436 hal 233 168 'CASE STUDY 2: Leveraging animation | For the more detailed version that you circulate as a follow
+00438 hal 234 150 'CASE STUDY 2: Leveraging animation | Moonville: active users over time Data source: ABC Report. F
+00439 hal 234 29 'CASE STUDY 2: Leveraging animation | YTD 2015 The revamped game plus partnerships with social med
+00441 hal 235 170 'CASE STUDY 3: Logic in order' | The initial graph you create might look something like Figur
+00463 hal 244 141 'CASE STUDY 4: Strategies for avoid | not at all. Note how difficult it is to concentrate on a sin
+00465 hal 245 158 'CASE STUDY 4: Strategies for avoid | Or we could use the same strategy to emphasize the decrease 
+00468 hal 247 141 'CASE STUDY 4: Strategies for avoid | If you were to shrink these down, they would look similar to
+00470 hal 248 150 'CASE STUDY 4: Strategies for avoid | As was the case with the prior approach, we can do this by s
+00471 hal 249 154 'CASE STUDY 4: Strategies for avoid | Data is self-reported by funders; percents sum to greater th
+00526 hal 271 23 'In closing' | Rather, you will create visualizations that are thoughtfully
+00532 hal 277 119 'A Accessibility, 138–145, 198' | overcomplicating, 139–141 poor design, 139 text, thoughtful 
+00533 hal 277 61 'B Bar charts, 50–59, 156–158,' | 161–162, 236–237 axis vs. data labels, 52 bar width, 53 Bar 
+00534 hal 278 141 'C Cairo, Alberto, 248 Case studies | alternatives to pie charts, 234–240 100% stacked horizontal 
+00535 hal 279 93 'C Cairo, Alberto, 248 Case studies | Cognitive load, 71–73 data-ink/signal-to-noise ratio, 72 Col
+00536 hal 279 10 'D Data-ink ratio, 72 Data Points ( | 132–135 Donut charts, 65 Duarte, Nancy, 22, 30, 72, 173
+00537 hal 279 87 'E Eager Eyes (blog), 247 Effective | 35–69 graphs, 43–49 area graphs, 59–60 bar charts, 50–59 lin
+00538 hal 280 83 'G Gestalt Principles of Visual' | Perception, 74–81 closure, 78, 92 connection, 80 continuity,
+00539 hal 280 16 'H Headlines, creating, 174 Heatmap | 135–138 super-categories, 136 Highlighting effects, 129–132 
+00540 hal 280 11 'I Iconic memory, 101 Ineffective g | of, 1 Infographics, 60–61 Information Visualization: Percept
+00541 hal 280 18 'L Line graph, 46–47, 152–154' | annotated with forecast, 154 Live presentation, 24–25 tables
+00542 hal 281 37 'M Make a Powerful Point (blog),' | 248 McCandless, David, 123, 142 McKee, Robert, 168 McMahon, 
+00543 hal 281 17 'P Perceptual Edge (blog), 248 Pie  | scatterplots, 44–45 PowerPoint, 244 Preattentive attributes,
+00544 hal 281 141 'S Scatterplots, 44–45' | modified, 45 Schwabish, Jon, 248 Secondary y-axis, 66–67 Sho
+00545 hal 282 112 'S Scatterplots, 44–45' | clear, 181–184 horizontal logic, 181–182 reverse storyboardi
+00546 hal 282 53 'T Tableau, 243–244 Tables, 40–43' | borders, 41 heatmap, 42–43 Thinking like a designer, 15–16, 
+00547 hal 282 6 'U Universal Principles of Design' | (Lidwell, Holden, and Butler), 129, 149
+00548 hal 283 62 'V Vertical logic, 182–183 The Visu | Quantitative Information (Tufte), 72 The Visual Miscellaneum
+00549 hal 283 13 'W Ware, Colin, 86, 118 Waterfall c | brute-force, 56–57 White space, 84–86 Written document or em
+00550 hal 284 8 'AGREEMENT' | Go to www.wiley.com/go/eula to access Wiley’s ebook EULA.

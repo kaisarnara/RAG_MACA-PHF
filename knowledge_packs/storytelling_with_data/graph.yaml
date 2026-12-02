@@ -1,0 +1,87 @@
+version: 0
+pack: storytelling_with_data
+# range = [chunk_awal, chunk_akhir] inklusif. anchor = potongan judul seksi pada chunk_awal (deteksi indeks berubah).
+
+chapters:
+  CH0_INTRO:    [14, 53]
+  CH1_CONTEXT:  [54, 91]
+  CH2_DISPLAY:  [92, 157]
+  CH3_CLUTTER:  [158, 203]
+  CH4_FOCUS:    [204, 264]
+  CH5_DESIGN:   [265, 314]
+  CH6_MODELS:   [315, 345]
+  CH7_STORY:    [346, 393]
+  CH8_RECAP:    [394, 421]
+  CH9_CASES:    [422, 489]
+  CH10_FINAL:   [490, 526]
+
+concepts:
+  EXPLORATORY_EXPLANATORY: {ranges: [[55, 57]], anchor: ["Exploratory"]}
+  AUDIENCE_CONTEXT:        {ranges: [[58, 62], [75, 81]], anchor: ["Who, what, and how", "Who, what, and how: illustrated"]}
+  CALL_TO_ACTION:          {ranges: [[63, 68]], anchor: ["What"]}
+  COMMUNICATION_MECHANISM: {ranges: [[66, 74]], anchor: ["Prompting action"]}
+  BIG_IDEA_STORYBOARD:     {ranges: [[82, 91]], anchor: ["Big Idea"]}
+  TEXT_AND_TABLES:         {ranges: [[94, 106]], anchor: ["Simple text"]}
+  POINTS_LINES:            {ranges: [[107, 118]], anchor: ["Graphs"]}
+  BAR_CHARTS:              {ranges: [[119, 138]], anchor: ["Bars"]}
+  BAR_BASELINE:            {ranges: [[120, 126]], anchor: ["Bars"]}            # batas awal perkiraan
+  ANNOTATION_LABELS:       {ranges: [[124, 125]], anchor: ["Graph axis"]}
+  ORDERING_CATEGORIES:     {ranges: [[136, 138]], anchor: ["The logical ordering"]}
+  AREA_AND_OTHER:          {ranges: [[139, 142]], anchor: ["Area"]}
+  AVOID_CHARTS:            {ranges: [[143, 157]], anchor: ["To be avoided"]}
+  COGNITIVE_LOAD:          {ranges: [[159, 160]], anchor: ["Cognitive load"]}
+  DATA_INK:                {ranges: [[161, 162]], anchor: ["data"]}
+  CLUTTER:                 {ranges: [[163, 164], [194, 203]], anchor: ["Clutter", "When redundant"]}
+  GESTALT:                 {ranges: [[165, 172]], anchor: ["Gestalt"]}
+  ALIGNMENT_WHITESPACE:    {ranges: [[173, 184]], anchor: ["Lack of visual order"]}
+  CONTRAST_STRATEGIC:      {ranges: [[185, 193]], anchor: ["Non"]}
+  ATTENTION_MEMORY:        {ranges: [[204, 211]], anchor: ["focus your"]}
+  PREATTENTIVE_ATTRIBUTES: {ranges: [[212, 239]], anchor: ["Preattentive attributes signal"]}
+  COLOR:                   {ranges: [[240, 259]], anchor: ["Color"]}
+  POSITION_ON_PAGE:        {ranges: [[260, 264]], anchor: ["Position"]}
+  AFFORDANCES:             {ranges: [[265, 282]], anchor: ["think like"]}
+  VISUAL_HIERARCHY:        {ranges: [[283, 289]], anchor: ["The power of super"]}   # V
+  ACCESSIBILITY:           {ranges: [[290, 296]], anchor: ["Accessibility"]}
+  ACTION_TITLES:           {ranges: [[297, 302]], anchor: ["Action titles"]}
+  AESTHETICS_ACCEPTANCE:   {ranges: [[303, 314]], anchor: ["Aesthetics"]}
+  MODEL_VISUALS:           {ranges: [[315, 345]], anchor: ["visuals"]}
+  STORY_STRUCTURE:         {ranges: [[346, 362], [369, 371], [382, 393]], anchor: ["lessons in storytelling", "The narrative", "The power of repetition"]}
+  NARRATIVE_HEADLINES:     {ranges: [[363, 368]], anchor: ["Using PowerPoint"]}
+
+examples:
+  STORY_REWRITE:  {ranges: [[372, 381]], anchor: ["Help me turn"], illustrates: [STORY_STRUCTURE]}
+  CS_DARK_BG:     {ranges: [[423, 426]], anchor: ["CASE STUDY 1"], illustrates: [COLOR]}
+  CS_ANIMATION:   {ranges: [[427, 439]], anchor: ["CASE STUDY 2"], illustrates: [PREATTENTIVE_ATTRIBUTES, ATTENTION_MEMORY]}
+  CS_ORDER:       {ranges: [[440, 461]], anchor: ["CASE STUDY 3"], illustrates: [ORDERING_CATEGORIES, BAR_CHARTS]}   # V
+  CS_SPAGHETTI:   {ranges: [[462, 473]], anchor: ["CASE STUDY 4"], illustrates: [CLUTTER, PREATTENTIVE_ATTRIBUTES]}
+  CS_PIE_ALT:     {ranges: [[474, 488]], anchor: ["CASE STUDY 5"], illustrates: [AVOID_CHARTS, BAR_CHARTS]}
+
+relations:
+  prerequisite:                                     # pahami kiri sebelum kanan
+    - [EXPLORATORY_EXPLANATORY, AUDIENCE_CONTEXT]   # M
+    - [AUDIENCE_CONTEXT, CALL_TO_ACTION]            # V (buku: data baru dibahas setelah audiens dan tujuan jelas)
+    - [CALL_TO_ACTION, BIG_IDEA_STORYBOARD]         # M
+    - [BIG_IDEA_STORYBOARD, STORY_STRUCTURE]        # M
+    - [COGNITIVE_LOAD, CLUTTER]                     # M
+    - [DATA_INK, CLUTTER]                           # M
+    - [GESTALT, ALIGNMENT_WHITESPACE]               # M
+    - [CLUTTER, ATTENTION_MEMORY]                   # M (urutan bab 3 -> 4)
+    - [ATTENTION_MEMORY, PREATTENTIVE_ATTRIBUTES]   # M
+    - [PREATTENTIVE_ATTRIBUTES, COLOR]              # M
+    - [BAR_CHARTS, BAR_BASELINE]                    # M
+    - [STORY_STRUCTURE, NARRATIVE_HEADLINES]        # M
+  related:                                          # dua arah
+    - [BAR_BASELINE, POINTS_LINES]                  # V (aturan nol tidak berlaku untuk line graph)
+    - [ANNOTATION_LABELS, CLUTTER]                  # V (label dalam batang dan sumbu yang berlebih mengurangi clutter)
+    - [CLUTTER, GESTALT]                            # M
+    - [CLUTTER, CONTRAST_STRATEGIC]                 # M
+    - [CLUTTER, ALIGNMENT_WHITESPACE]               # M
+    - [PREATTENTIVE_ATTRIBUTES, CONTRAST_STRATEGIC] # M
+    - [VISUAL_HIERARCHY, AFFORDANCES]               # M
+    - [VISUAL_HIERARCHY, PREATTENTIVE_ATTRIBUTES]   # V (ukuran dan warna menunjukkan urutan perhatian)
+    - [ACCESSIBILITY, CLUTTER]                      # M ("don't overcomplicate")
+    - [ACCESSIBILITY, ACTION_TITLES]                # M ("text is your friend")
+    - [ACTION_TITLES, NARRATIVE_HEADLINES]          # M
+    - [ACTION_TITLES, STORY_STRUCTURE]              # M
+    - [AVOID_CHARTS, BAR_CHARTS]                    # M
+    - [POSITION_ON_PAGE, ALIGNMENT_WHITESPACE]      # M

@@ -1,0 +1,13 @@
+{
+  "name": "storytelling_with_data",
+  "title": "Storytelling with Data (Knaflic)",
+  "language": "en",
+  "source_files": ["storytelling_with_data.pdf"],
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "chunk_target_words": 140,
+  "chunk_overlap_sentences": 1,
+  "is_demo": false,
+  "page_offset": 16,
+  "content_first_page": 1,
+  "content_last_page": 256
+}
